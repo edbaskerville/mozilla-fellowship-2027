@@ -1,0 +1,11 @@
+[package]
+name = "pxdb"
+version = "0.3.0"
+authors = ["Ed Baskerville <ed@edbaskerville.com>", "Peter Abrahamsen <rainhead@gmail.com>"]
+edition = "2018"
+
+[dependencies]
+rusqlite = { version = "0.21", features = ["bundled", "chrono", "uuid"] }
+uuid = { version = "0.8", features = ["serde", "v4", "v5"] }
+unindent = { version = "0.1" }
+chrono = { version = "0.4" }
